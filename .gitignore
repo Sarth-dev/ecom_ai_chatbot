@@ -1,0 +1,21 @@
+# Node
+node_modules/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Databases
+*.db
+prisma/dev.db
+
+# Build output
+dist/
+dist-ssr/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
