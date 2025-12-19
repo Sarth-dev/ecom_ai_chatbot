@@ -1,4 +1,4 @@
-# Spur – AI Live Chat Support Agent (Founding Engineer Take-Home)
+#  AI Live Chat Support Agent 
 
 ## Overview
 
