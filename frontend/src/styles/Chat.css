@@ -1,5 +1,6 @@
+/* chat area */
 .chat-container {
-  max-width: 500px;
+  max-width: 500px;                   
   margin: 40px auto;
   font-family: sans-serif;
 }
@@ -12,6 +13,7 @@
   background: #fafafa;
 }
 
+/* msg area */
 .message {
   padding: 8px 12px;
   margin-bottom: 8px;
@@ -30,6 +32,7 @@
   color: black;
 }
 
+/* input area */
 .input-area {
   display: flex;
   margin-top: 10px;
